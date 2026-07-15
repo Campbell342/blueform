@@ -1,0 +1,188 @@
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #ededed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+#vanta-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;  
+    z-index: 0;
+}
+
+/* Card Container */
+.container {
+    display: flex;
+    width: 900px;
+    justify-content:center;
+    max-width: 95%;
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    z-index: 1;
+    position: relative;
+}
+ 
+
+/* Left Panel (Purple Side) */
+.left-side {
+    flex: 1;
+    background-color: #4841e1;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    text-align: center;
+}
+
+.left-side h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.left-side p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-bottom: 40px;
+    max-width: 320px;
+}
+
+.left-side .signin-btn {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.left-side .signin-btn:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+/* Right Panel (Form Side) */
+.right-side {
+    flex: 1;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.right-side h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 30px;
+}
+
+form {
+    width: 100%;
+    max-width: 340px;
+}
+
+/* Input Fields */
+.input-group {
+    position: relative;
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+.input-group i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #777777;
+    font-size: 1.1rem;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 12px 12px 45px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    color: #333333;
+    outline: none;
+}
+
+.input-group input::placeholder {
+    color: #888888;
+}
+
+/* Primary Action Button */
+.signup-btn {
+    width: 100%;
+    background-color: #4841e1;
+    color: #ffffff;
+    border: none;
+    padding: 14px;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.2s ease;
+}
+
+.signup-btn:hover {
+    background-color: #362fbe;
+}
+
+/* Footer & Social Section */
+.social-text {
+    margin-top: 25px;
+    font-size: 1rem;
+    color: #000000;
+}
+
+.social-icons {
+    display: flex;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.social-icons .icon-link {
+    color: #4841e1;
+    font-size: 1.8rem;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.social-icons .icon-link:hover {
+    color: #0e0d0d;
+}
+
+
+/* Responsiveness for smaller screens */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        width: 100%;
+        max-width: 450px;
+        margin: 20px;
+    }
+    
+    .left-side, .right-side {
+        padding: 40px 20px;
+    }
+}
